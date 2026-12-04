@@ -1,5 +1,7 @@
 # torque-trace-checker
 
+[![ci](https://github.com/andrew-myers-collab/torque-trace-checker/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/torque-trace-checker/actions/workflows/ci.yml)
+
 A fastening tool can report "OK" on final torque alone while the torque-angle curve shows a cross-thread, a missing washer, a stripped thread, or a re-hit of a joint that was already tight. This tool reads torque and angle traces, checks each one against a pass window per joint (final torque, final angle, gradient, early peak, torque drop, re-hit), and prints an OK / NOK result per trace, a batch summary per joint, and an SVG plot of the curve with its windows. Python 3, standard library only.
 
 ## Quick start
