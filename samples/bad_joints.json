@@ -1,0 +1,18 @@
+{
+  "J1": {
+    "threshold_nm": 2.0,
+    "torque_min": 10.5,
+    "torque_max": 9.5,
+    "angle_min": 15.0,
+    "angle_max": 40.0,
+    "gradient_min": 0.2,
+    "gradient_max": 0.6,
+    "gradient_band": [
+      0.5,
+      0.9
+    ],
+    "early_peak_max_nm": 1.5,
+    "drop_pct": 20.0,
+    "rehit_angle_deg": 5.0
+  }
+}

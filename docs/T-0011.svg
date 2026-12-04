@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480" font-family="sans-serif" font-size="12">
+<rect x="0" y="0" width="800" height="480" fill="#ffffff"/>
+<text x="70" y="24" font-size="15">T-0011 (J1) NOK TQ014,TQ020</text>
+<rect id="window" x="293.83" y="90.22" width="223.83" height="31.88" fill="#2e7d32" fill-opacity="0.15" stroke="#2e7d32" stroke-dasharray="4 3"/>
+<line x1="70.00" y1="40.00" x2="70.00" y2="425.00" stroke="#dddddd"/>
+<text x="70.00" y="441.00" text-anchor="middle">-10</text>
+<line x1="159.53" y1="40.00" x2="159.53" y2="425.00" stroke="#dddddd"/>
+<text x="159.53" y="441.00" text-anchor="middle">0</text>
+<line x1="249.07" y1="40.00" x2="249.07" y2="425.00" stroke="#dddddd"/>
+<text x="249.07" y="441.00" text-anchor="middle">10</text>
+<line x1="338.60" y1="40.00" x2="338.60" y2="425.00" stroke="#dddddd"/>
+<text x="338.60" y="441.00" text-anchor="middle">20</text>
+<line x1="428.13" y1="40.00" x2="428.13" y2="425.00" stroke="#dddddd"/>
+<text x="428.13" y="441.00" text-anchor="middle">30</text>
+<line x1="517.67" y1="40.00" x2="517.67" y2="425.00" stroke="#dddddd"/>
+<text x="517.67" y="441.00" text-anchor="middle">40</text>
+<line x1="607.20" y1="40.00" x2="607.20" y2="425.00" stroke="#dddddd"/>
+<text x="607.20" y="441.00" text-anchor="middle">50</text>
+<line x1="696.73" y1="40.00" x2="696.73" y2="425.00" stroke="#dddddd"/>
+<text x="696.73" y="441.00" text-anchor="middle">60</text>
+<line x1="70" y1="425.00" x2="780" y2="425.00" stroke="#dddddd"/>
+<text x="64" y="429.00" text-anchor="end">0</text>
+<line x1="70" y1="361.23" x2="780" y2="361.23" stroke="#dddddd"/>
+<text x="64" y="365.23" text-anchor="end">2</text>
+<line x1="70" y1="297.46" x2="780" y2="297.46" stroke="#dddddd"/>
+<text x="64" y="301.46" text-anchor="end">4</text>
+<line x1="70" y1="233.70" x2="780" y2="233.70" stroke="#dddddd"/>
+<text x="64" y="237.70" text-anchor="end">6</text>
+<line x1="70" y1="169.93" x2="780" y2="169.93" stroke="#dddddd"/>
+<text x="64" y="173.93" text-anchor="end">8</text>
+<line x1="70" y1="106.16" x2="780" y2="106.16" stroke="#dddddd"/>
+<text x="64" y="110.16" text-anchor="end">10</text>
+<line x1="70" y1="42.39" x2="780" y2="42.39" stroke="#dddddd"/>
+<text x="64" y="46.39" text-anchor="end">12</text>
+<rect x="70" y="40" width="710" height="385" fill="none" stroke="#333333"/>
+<line id="threshold" x1="70" y1="361.23" x2="780" y2="361.23" stroke="#1565c0" stroke-dasharray="6 3"/>
+<text x="76" y="357.23" fill="#1565c0">snug threshold 2 Nm</text>
+<path class="curve nok" id="curve-T-0011" d="M101.34,383.87 L159.53,357.72 L217.73,333.81 L275.93,307.99 L334.12,285.03 L392.32,259.52 L450.52,235.29 L508.71,208.83 L566.91,183.96 L625.11,159.72 L683.30,134.86 L741.50,110.94 L750.45,106.16 L750.45,108.71 L750.45,111.90 L750.45,112.54 L750.45,112.86" fill="none" stroke="#c62828" stroke-width="2"/>
+<text x="425.00" y="468" text-anchor="middle">angle from snug (deg)</text>
+<text transform="rotate(-90 16 232.50)" x="16" y="232.50" text-anchor="middle">torque (Nm)</text>
+</svg>
